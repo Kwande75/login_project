@@ -1,0 +1,161 @@
+
+        /* --- Page Layout --- */
+        body {
+            font-family: Arial, sans-serif; /* Use Arial font */
+            background-color: #f2f2f2;      /* Light grey background */
+            display: flex;                  /* Use flexbox to center content */
+            justify-content: center;        /* Center horizontally */
+            align-items: center;            /* Center vertically */
+            height: 100vh;                  /* Full screen height */
+            margin: 0;                      /* Remove default margin */
+        }
+
+        /* --- Login Box --- */
+        /* Style the white box that contains the form */
+        .container {
+            background-color: white;                    /* White background */
+            padding: 40px;                              /* Space inside the box */
+            border-radius: 10px;                        /* Rounded corners */
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);      /* Subtle shadow around the box */
+            width: 300px;                               /* Fixed width */
+        }
+
+        /* --- Title --- */
+        /* Style the "Login" heading */
+        h2 {
+            text-align: center;     /* Center the title */
+            margin-bottom: 20px;    /* Space below the title */
+            color: #333;            /* Dark grey color */
+        }
+
+        /* --- Input Fields --- */
+        /* Style the username and password input fields */
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;            /* Full width of the container */
+            padding: 10px;          /* Space inside the input */
+            margin: 10px 0;         /* Space above and below each input */
+            border: 1px solid #ccc; /* Light grey border */
+            border-radius: 5px;     /* Rounded corners */
+            box-sizing: border-box; /* Include padding in width calculation */
+        }
+
+        /* --- Login Button --- */
+        /* Style the login button */
+        button {
+            width: 100%;            /* Full width of the container */
+            padding: 10px;          /* Space inside the button */
+            background-color: #4CAF50; /* Green background */
+            color: white;           /* White text */
+            border: none;           /* Remove default border */
+            border-radius: 5px;     /* Rounded corners */
+            cursor: pointer;        /* Show pointer cursor on hover */
+            font-size: 16px;        /* Font size */
+        }
+
+        /* Change button color when hovered */
+        button:hover {
+            background-color: #45a049; /* Slightly darker green on hover */
+        }
+
+        /* --- Flash Messages --- */
+        /* Style the error or success messages */
+        .message {
+            color: red;             /* Red text for errors */
+            text-align: center;     /* Center the message */
+            margin-bottom: 10px;    /* Space below the message */
+        }
+
+        /* --- Register Link --- */
+        /* Style the "Don't have an account?" section */
+        .register-link {
+            text-align: center;     /* Center the text */
+            margin-top: 15px;       /* Space above the link */
+        }
+
+        /* Style the register link */
+        .register-link a {
+            color: #4CAF50;         /* Green color to match the button */
+            text-decoration: none;  /* Remove underline */
+        }
+
+        /* --- Page Layout --- */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+ 
+        /* --- Register Box --- */
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+        }
+ 
+        /* --- Title --- */
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+ 
+        /* --- Input Fields --- */
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+ 
+        /* --- Register Button --- */
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+ 
+        button:hover {
+            background-color: #45a049;
+        }
+ 
+        /* --- Flash Messages --- */
+        .message {
+            color: red;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+ 
+        /* --- Login Link --- */
+        .register-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+ 
+        .register-link a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+ 
+        /* --- Password hint --- */
+        .hint {
+            font-size: 12px;
+            color: #999;
+            margin-top: -6px;
+            margin-bottom: 6px;
+        }

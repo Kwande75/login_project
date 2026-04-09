@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document -->
+<html lang="en">
+<head>
+        <title>Login Page</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <meta http-equiv="refresh" content = "60"/> 
+        <script src="index.js"></script>
+
+</head>
+
+<div class="container">
+
+        <!-- Login heading -->
+        <h2>Login</h2>
+
+        <!-- Flash Messages Section -->
+        <!-- This shows messages like "Invalid username or password" or "Account created!" -->
+                <!-- Loop through all messages and display them -->
+                
+                    <p class="message"></p>
+            
+        <!-- Login Form -->
+        <!-- method="POST" sends the form data securely -->
+        <!-- action="/login" sends the data to the login route in app.py -->
+        <form method="POST" action="/login">
+
+            <!-- Username input field -->
+            <!-- name="username" matches request.form['username'] in app.py -->
+            <input type="text" name="username" placeholder="Username" required><br>
+
+            <!-- Password input field -->
+            <!-- type="password" hides the characters as the user types -->
+            <!-- name="password" matches request.form['password'] in app.py -->
+            <input type="password" name="password" placeholder="Password" required><br>
+
+            <!-- Submit button to send the form -->
+            <button type="submit">Login</button>
+
+        </form>
+
+        <!-- Register Link -->
+        <!-- Shown at the bottom for users who don't have an account yet -->
+        <div class="register-link">
+            <p>Don't have an account? <a href="/register">Register here</a></p>
+        </div>
+
+    </div>
+
+
+</html>

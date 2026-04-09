@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document -->
+<html lang="en">
+
+<head> 
+    <title>Register Page</title>
+    <link rel="stylesheet" href="style1.css"> 
+    <meta http-equiv="refresh" content = "60"/> 
+</head>
+<body>
+    <div class="container">
+    <h2>Register</h2>
+        <!-- Flash message placeholder -->
+        <!-- <p class="message">Passwords do not match.</p> -->
+ 
+        <form action="/register" method="POST">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="email" name="email" placeholder="Email address" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <p class="hint">Minimum 8 characters</p>
+            <input type="password" name="confirm_password" placeholder="Confirm password" required>
+            <button type="submit">Create Account</button> <!--remember to put an href to the login page--> 
+        </form>
+ 
+        <div class="register-link">
+            Already have an account? <a href="/login">Log in</a>
+        </div>
+    </div>
+</body>
+<script src="reg.py"></script>
+</html>
+ 
