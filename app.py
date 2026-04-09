@@ -21,7 +21,7 @@ def register():
 
 if __name__ == "__main__":
     app.run(debug=True)
-    
+
 
 
 # Create the Flask app
@@ -151,7 +151,6 @@ def logout():
 
     # Redirect back to the login page
     return redirect(url_for('login'))
-
 
 # --- Run the App ---
 # This starts the Flask server when you run app.py directly

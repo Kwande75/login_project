@@ -66,7 +66,7 @@ def register():
 @app.route('/login')
 def login():
     return render_template('login.html')
- 
+
 # --- Create DB and run ---
 if __name__ == '__main__':
     with app.app_context():
